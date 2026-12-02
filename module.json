@@ -1,0 +1,23 @@
+{
+    "name": "Noreply Guard",
+    "alias": "noreplyguard",
+    "description": "Skips the mailbox auto-reply when the customer address is a noreply address.",
+    "author": "NeptunedGmbH",
+    "authorUrl": "https://github.com/NeptunedGmbH",
+    "keywords": ["auto reply", "noreply"],
+    "version": "1.0.0",
+    "active": 1,
+    "order": 0,
+    "detailsUrl": "https://github.com/NeptunedGmbH/freescout-noreply-guard/releases/tag/v1.0.0",
+    "latestVersionUrl": "https://raw.githubusercontent.com/NeptunedGmbH/freescout-noreply-guard/refs/heads/main/version.txt",
+    "latestVersionZipUrl": "https://github.com/NeptunedGmbH/freescout-noreply-guard/releases/latest/download/NoreplyGuard.zip",
+    "sha256sumsUrl": "https://github.com/NeptunedGmbH/freescout-noreply-guard/releases/latest/download/SHA256SUMS",
+    "healthCommand": "noreplyguard:health",
+    "changelogUrl": "https://github.com/NeptunedGmbH/freescout-noreply-guard/releases/tag/v1.0.0",
+    "providers": [
+        "Modules\\NoreplyGuard\\Providers\\NoreplyGuardServiceProvider"
+    ],
+    "aliases": {},
+    "files": [],
+    "requires": []
+}

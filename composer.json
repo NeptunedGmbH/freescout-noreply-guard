@@ -1,0 +1,12 @@
+{
+    "name": "neptunedgmbh/freescout-noreply-guard",
+    "description": "Skip FreeScout mailbox auto-replies to noreply addresses",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Modules\\NoreplyGuard\\": ""
+        }
+    },
+    "minimum-stability": "stable"
+}
