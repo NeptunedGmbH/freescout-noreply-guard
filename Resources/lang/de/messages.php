@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'menu_off' => 'Auto-Antwort aus',
+    'menu_on' => 'Auto-Antwort an',
+    'settings_title' => 'Auto-Antworten',
+    'intro' => 'Diese Adressen bekommen keine automatische Antwort, weder vom Postfach noch von einem Arbeitsablauf. Eine manuelle Antwort bleibt möglich.',
+    'add' => 'Hinzufügen',
+    'remove' => 'Entfernen',
+    'empty' => 'Keine Adresse gesperrt.',
+    'placeholder' => 'name@example.com',
+    'invalid' => 'Das ist keine E-Mail-Adresse.',
+    'no_address' => 'Dieses Gespräch hat keine E-Mail-Adresse.',
+    'added' => ':email bekommt keine Auto-Antwort mehr.',
+    'removed' => 'Auto-Antwort für :email ist wieder an.',
+    'address' => 'Adresse',
+    'subjects' => 'Betreff',
+    'subjects_intro' => 'Trifft der Betreff auf einen regulären Ausdruck zu, geht keine automatische Antwort raus. Mit Schrägstrichen gilt das Muster so, wie es dasteht. Ohne Schrägstriche wird es ohne Rücksicht auf Großschreibung gelesen.',
+    'subjects_empty' => 'Kein Betreff gesperrt.',
+    'pattern' => 'Muster',
+    'pattern_placeholder' => '/out[\\s-]*of[\\s-]*office/i',
+    'invalid_pattern' => 'Das ist kein gültiger regulärer Ausdruck.',
+    'pattern_added' => 'Betreff-Muster gespeichert.',
+    'pattern_removed' => 'Betreff-Muster entfernt.',
+];

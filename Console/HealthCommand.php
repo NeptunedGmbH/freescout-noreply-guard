@@ -79,6 +79,12 @@ class HealthCommand extends Command
             'composer.json',
             'Providers/NoreplyGuardServiceProvider.php',
             'Console/HealthCommand.php',
+            'Blocked.php',
+            'Subjects.php',
+            'start.php',
+            'Http/routes.php',
+            'Http/Controllers/NoreplyGuardController.php',
+            'Resources/views/settings.blade.php',
         ];
         $missing = [];
         foreach ($relative as $path) {
@@ -96,6 +102,9 @@ class HealthCommand extends Command
         $classes = [
             'Modules\\NoreplyGuard\\Providers\\NoreplyGuardServiceProvider',
             'Modules\\NoreplyGuard\\Console\\HealthCommand',
+            'Modules\\NoreplyGuard\\Blocked',
+            'Modules\\NoreplyGuard\\Subjects',
+            'Modules\\NoreplyGuard\\Http\\Controllers\\NoreplyGuardController',
         ];
         $missing = [];
         foreach ($classes as $class) {

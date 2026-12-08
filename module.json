@@ -18,6 +18,8 @@
         "Modules\\NoreplyGuard\\Providers\\NoreplyGuardServiceProvider"
     ],
     "aliases": {},
-    "files": [],
+    "files": [
+        "start.php"
+    ],
     "requires": []
 }

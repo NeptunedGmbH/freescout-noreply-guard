@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'menu_off' => 'Auto-reply off',
+    'menu_on' => 'Auto-reply on',
+    'settings_title' => 'Auto-replies',
+    'intro' => 'These addresses get no automatic reply, neither from the mailbox nor from a workflow. A manual reply is still possible.',
+    'add' => 'Add',
+    'remove' => 'Remove',
+    'empty' => 'No address is blocked.',
+    'placeholder' => 'name@example.com',
+    'invalid' => 'That is not an email address.',
+    'no_address' => 'This conversation has no email address.',
+    'added' => ':email will no longer get an auto-reply.',
+    'removed' => 'Auto-reply for :email is on again.',
+    'address' => 'Address',
+    'subjects' => 'Subject',
+    'subjects_intro' => 'When the subject matches a regular expression, no automatic reply is sent. A pattern with slashes is used as written. Without slashes it is read case-insensitively.',
+    'subjects_empty' => 'No subject is blocked.',
+    'pattern' => 'Pattern',
+    'pattern_placeholder' => '/out[\\s-]*of[\\s-]*office/i',
+    'invalid_pattern' => 'That is not a valid regular expression.',
+    'pattern_added' => 'Subject pattern saved.',
+    'pattern_removed' => 'Subject pattern removed.',
+];

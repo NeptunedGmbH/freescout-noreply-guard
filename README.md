@@ -1,8 +1,8 @@
 # FreeScout — Noreply Guard
 
-Skips the mailbox auto-reply when the customer address is a noreply address.
+Skips mailbox auto-replies and workflow mail to noreply addresses, to addresses turned off in the conversation menu or in **Settings → Auto-replies**, and to conversations whose subject matches a configured pattern.
 
-FreeScout still creates the conversation. It does not send the automatic acknowledgement to addresses that cannot receive a reply. Workflow actions that email the customer are unchanged; exclude those addresses with a customer-email condition on the workflow.
+A manual reply is still sent. FreeScout still creates the conversation.
 
 An address matches when it contains any of these, case-insensitive:
 
@@ -16,6 +16,16 @@ An address matches when it contains any of these, case-insensitive:
 | `do_not_reply` | `do_not_reply@…` |
 
 `no-reply` is not a substring of `noreply`, so both forms are listed.
+
+## Per address
+
+In a conversation, **More actions → Auto-reply off** blocks that sender. The same list is under **Manage → Settings → Auto-replies**, where addresses can be added and removed. **Auto-reply on** lifts the block.
+
+## Subjects
+
+The same settings page has a subject list. A pattern written with slashes is used as given. A pattern without slashes is compiled as a case-insensitive regular expression.
+
+Until the list is edited, the module uses `/out[\s-]*of[\s-]*office/i`, which matches `Out of Office` and `Out-of-Office`. Removing every pattern leaves the list empty.
 
 ## Requirements
 
