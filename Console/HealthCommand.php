@@ -85,6 +85,7 @@ class HealthCommand extends Command
             'Http/routes.php',
             'Http/Controllers/NoreplyGuardController.php',
             'Resources/views/settings.blade.php',
+            'Public/img/module.png',
         ];
         $missing = [];
         foreach ($relative as $path) {
